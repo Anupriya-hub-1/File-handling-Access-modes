@@ -1,0 +1,27 @@
+file=open("class8.txt","w")
+file.write("\nRoy-roll no.1, Fav subject: Mathematics\nFathima-roll no.2, Fav subject: English\nKrithika-roll no.3, Fav subject: Physics\nArya-roll no.4, Fav subject: Chemistry\nVihaan-roll no.5, Fav subject:Mathematics\nArjun-roll no.6, Fav subject: Computer Science\nAnanya-roll no.7, Fav subject: Biology\nAyaan-roll no.8, Fav subject: Social studies\nAkshara-roll no.9, Fav subject: Chemistry\nNivedha-roll no.9, Fav subject: Biology\nAryan-roll no.10, Fav subject: Mathematics")
+file.close()
+
+#opening the file
+file=open("class8.txt","r")
+print("=> CLASS 8 STUDENTS DETAILS:")
+print(file.read())
+file.close()
+
+#opening the file in append mode (add)
+file_append=open("class8.txt","a")
+print("\n=> CLASS 8 STUDENTS DETAILS UPDATE 1:")
+file_append.write("\nRiya-roll no.11, Fav subject: Computer Science\nMohit-roll no.12, Fav subject: Physics")
+file_append.close()
+file_append=open("class8.txt","r")
+print(file_append.read())
+file_append.close()
+
+#opening the file in write mode (Arranged in alphabetical order)(overwrite)
+file_write=open("class8.txt","w")
+print("\n=> CLASS 8 STUDENTS DETAILS UPDATE 2:")
+file_write.write("\nAkshara-roll no.1, Fav subject: Chemistry\nAnanya-roll no.2, Fav subject: Biology\nArjun-roll no.3, Fav subject: Computer Science\nAyaan-roll no.4, Fav subject: Social studies\nArya-roll no.5, Fav subject: Chemistry\nAryan-roll no.6, Fav subject: Mathematics\nFathima-roll no.7, Fav subject: English\nKrithika-roll no.8, Fav subject: Physics\nMohit-roll no.9, Fav subject: Physics\nRiya-roll no.10, Fav subject: Computer Science\nRoy-roll no.11, Fav subject: Mathematics\nVihaan-roll no.12, Fav subject:Mathematics")
+file_write.close()
+file_write=open("class8.txt","r")
+print(file_write.read())
+file_append.close()
